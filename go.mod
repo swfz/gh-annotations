@@ -3,8 +3,8 @@ module github.com/swfz/gh-annotations
 go 1.27.0
 
 require (
-	github.com/cli/cli/v2 v2.106.0
-	github.com/cli/go-gh/v2 v2.17.0
+	github.com/cli/cli/v2 v2.106.1
+	github.com/cli/go-gh/v2 v2.17.1
 	github.com/stretchr/testify v1.12.1
 )
 
@@ -15,7 +15,7 @@ require (
 	github.com/charmbracelet/colorprofile v0.4.3 // indirect
 	github.com/charmbracelet/lipgloss v1.1.1-0.20250404203927-76690c660834 // indirect
 	github.com/charmbracelet/ultraviolet v0.0.0-20261008173134-6b8d4baf91b4 // indirect
-	github.com/charmbracelet/x/ansi v0.11.10 // indirect
+	github.com/charmbracelet/x/ansi v0.12.0 // indirect
 	github.com/charmbracelet/x/cellbuf v0.0.15 // indirect
 	github.com/charmbracelet/x/term v0.2.2 // indirect
 	github.com/charmbracelet/x/termios v0.1.1 // indirect
