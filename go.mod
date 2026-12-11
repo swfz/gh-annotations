@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/cli/cli/v2 v2.106.0
-	github.com/cli/go-gh/v2 v2.17.0
+	github.com/cli/go-gh/v2 v2.17.1
 	github.com/stretchr/testify v1.12.1
 )
 
