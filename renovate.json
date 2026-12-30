@@ -15,5 +15,13 @@
     "enabled": true,
     "labels": ["security", "renovate"]
   },
-  "labels": ["renovate"]
+  "labels": ["renovate"],
+  "packageRules": [
+    {
+      "description": "major 以外の更新は CI が green なら自動マージする",
+      "matchUpdateTypes": ["minor", "patch", "digest", "pin"],
+      "automerge": true,
+      "automergeType": "pr"
+    }
+  ]
 }
